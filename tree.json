@@ -1,0 +1,1608 @@
+{
+ "updated": "2026-12-26",
+ "people": [
+  {
+   "id": "ya",
+   "short": "Остап Криничний",
+   "status": "known",
+   "alive": true,
+   "places": [
+    "kyiv"
+   ],
+   "notes": [],
+   "gaps": [],
+   "name": "Остап Андрійович Криничний",
+   "sex": "m",
+   "gen": 0,
+   "clan": "krynychni",
+   "place": "Київ",
+   "proof": "family",
+   "certainty": "proven",
+   "born": "14.05.1998",
+   "bornPlace": "Київ",
+   "parents": [
+    "tato",
+    "mama"
+   ],
+   "rel": "я",
+   "about": "Основа дерева. Від цієї людини сторінка рахує покоління.",
+   "sosa": 1
+  },
+  {
+   "id": "sestra",
+   "short": "Соломія Кринична",
+   "status": "known",
+   "alive": true,
+   "places": [
+    "kyiv"
+   ],
+   "notes": [],
+   "gaps": [],
+   "name": "Соломія Андріївна Кринична",
+   "sex": "f",
+   "gen": 0,
+   "clan": "krynychni",
+   "place": "Київ",
+   "proof": "family",
+   "certainty": "proven",
+   "born": "02.10.2002",
+   "parents": [
+    "tato",
+    "mama"
+   ],
+   "rel": "сестра",
+   "line": "collateral"
+  },
+  {
+   "id": "tato",
+   "short": "Андрій Криничний",
+   "status": "known",
+   "alive": true,
+   "places": [
+    "krynytsia",
+    "kyiv"
+   ],
+   "notes": [],
+   "gaps": [],
+   "name": "Андрій Петрович Криничний",
+   "sex": "m",
+   "gen": 1,
+   "clan": "krynychni",
+   "place": "Криниця",
+   "proof": "family",
+   "certainty": "proven",
+   "born": "21.03.1970",
+   "bornPlace": "Криниця",
+   "parents": [
+    "did-petro",
+    "baba-hanna"
+   ],
+   "spouse": [
+    "mama"
+   ],
+   "rel": "тато",
+   "about": "Тато. Виріс у Криниці, вчився і лишився в Києві.",
+   "jobs": [
+    {
+     "what": "інженер",
+     "years": "від 1993"
+    }
+   ],
+   "sosa": 2,
+   "line": "patrilineal"
+  },
+  {
+   "id": "mama",
+   "short": "Леся Кринична",
+   "status": "known",
+   "alive": true,
+   "places": [
+    "haiok",
+    "kyiv"
+   ],
+   "notes": [],
+   "gaps": [],
+   "name": "Леся Василівна Кринична (дів. Гай)",
+   "sex": "f",
+   "gen": 1,
+   "clan": "krynychni",
+   "place": "Гайок",
+   "proof": "family",
+   "certainty": "proven",
+   "born": "09.11.1973",
+   "bornPlace": "Гайок",
+   "maiden": "Гай",
+   "parents": [
+    "did-vasyl",
+    "baba-mariia"
+   ],
+   "rel": "мама",
+   "about": "Мама. Народилась на Поліссі.",
+   "spouse": [
+    "tato"
+   ],
+   "sosa": 3,
+   "line": "matrilineal"
+  },
+  {
+   "id": "titka",
+   "short": "Оксана Верба",
+   "status": "known",
+   "alive": true,
+   "places": [
+    "krynytsia"
+   ],
+   "notes": [],
+   "gaps": [],
+   "name": "Оксана Петрівна Верба (дів. Кринична)",
+   "sex": "f",
+   "gen": 1,
+   "clan": "krynychni",
+   "place": "Криниця",
+   "proof": "family",
+   "certainty": "proven",
+   "born": "1967",
+   "maiden": "Кринична",
+   "parents": [
+    "did-petro",
+    "baba-hanna"
+   ],
+   "rel": "татова сестра",
+   "line": "collateral"
+  },
+  {
+   "id": "did-petro",
+   "short": "Петро Криничний",
+   "status": "known",
+   "alive": false,
+   "places": [
+    "krynytsia"
+   ],
+   "notes": [],
+   "gaps": [],
+   "name": "Петро Іванович Криничний",
+   "sex": "m",
+   "gen": 2,
+   "clan": "krynychni",
+   "place": "Криниця",
+   "proof": "archive",
+   "certainty": "proven",
+   "born": "12.07.1941",
+   "bornPlace": "Криниця",
+   "died": "03.02.2009",
+   "burial": "Криниця, сільське кладовище",
+   "parents": [
+    "ivan",
+    "uliana"
+   ],
+   "spouse": [
+    "baba-hanna"
+   ],
+   "stan": "selianyn",
+   "about": "Дід Петро. Батька не памʼятав: той загинув на війні. Усе життя пропрацював механіком.",
+   "jobs": [
+    {
+     "what": "механік",
+     "years": "1962 - 2001"
+    }
+   ],
+   "sosa": 4,
+   "line": "patrilineal"
+  },
+  {
+   "id": "baba-hanna",
+   "short": "Ганна Кринична",
+   "status": "known",
+   "alive": true,
+   "places": [
+    "levady",
+    "krynytsia"
+   ],
+   "notes": [],
+   "gaps": [],
+   "name": "Ганна Степанівна Кринична (дів. Левада)",
+   "sex": "f",
+   "gen": 2,
+   "clan": "levady-rid",
+   "place": "Левади",
+   "proof": "family",
+   "certainty": "proven",
+   "born": "28.11.1937",
+   "bornPlace": "Левади",
+   "maiden": "Левада",
+   "parents": [
+    "stepan",
+    "paraska"
+   ],
+   "about": "Баба Ганна. Памʼятає найбільше в родині.",
+   "spouse": [
+    "did-petro"
+   ],
+   "sosa": 5,
+   "line": "paternal",
+   "risk": "age"
+  },
+  {
+   "id": "did-vasyl",
+   "short": "Василь Гай",
+   "status": "known",
+   "alive": false,
+   "places": [
+    "haiok"
+   ],
+   "notes": [],
+   "gaps": [],
+   "name": "Василь Данилович Гай",
+   "sex": "m",
+   "gen": 2,
+   "clan": "hai",
+   "place": "Гайок",
+   "proof": "family",
+   "certainty": "proven",
+   "born": "01.01.1945",
+   "bornPlace": "Гайок",
+   "died": "2015",
+   "burialEst": "Гайок",
+   "burialWhy": "жив і помер у цьому селі",
+   "parents": [
+    "danylo",
+    "katria"
+   ],
+   "spouse": [
+    "baba-mariia"
+   ],
+   "about": "Дід Василь. Записаний 1 січня, а народився, казали, восени.",
+   "sosa": 6,
+   "line": "maternal"
+  },
+  {
+   "id": "baba-mariia",
+   "short": "Марія Гай",
+   "status": "known",
+   "alive": true,
+   "places": [
+    "haiok"
+   ],
+   "notes": [],
+   "gaps": [],
+   "name": "Марія Тимофіївна Гай (дів. Струк)",
+   "sex": "f",
+   "gen": 2,
+   "clan": "struky",
+   "place": "Гайок",
+   "proof": "family",
+   "certainty": "proven",
+   "born": "17.08.1950",
+   "bornPlace": "Гайок",
+   "maiden": "Струк",
+   "parents": [
+    "tymofii",
+    "motria"
+   ],
+   "about": "Баба Марія. Береже родинні фото.",
+   "spouse": [
+    "did-vasyl"
+   ],
+   "sosa": 7,
+   "line": "matrilineal",
+   "risk": "age"
+  },
+  {
+   "id": "ivan",
+   "short": "Іван Криничний",
+   "status": "known",
+   "alive": false,
+   "places": [
+    "krynytsia"
+   ],
+   "notes": [],
+   "gaps": [],
+   "name": "Іван Омелянович Криничний",
+   "sex": "m",
+   "gen": 3,
+   "clan": "krynychni",
+   "place": "Криниця",
+   "proof": "archive",
+   "certainty": "proven",
+   "born": "24.06.1912",
+   "bornPlace": "Криниця",
+   "died": "10.1943",
+   "cause": "загинув на війні",
+   "causeRaw": "убитий",
+   "burialEst": "братська могила на Черкащині",
+   "burialWhy": "там тоді воював його полк",
+   "parents": [
+    "omelian",
+    "horpyna"
+   ],
+   "spouse": [
+    "uliana"
+   ],
+   "stan": "kozak",
+   "about": "Прадід Іван. Пішов на війну влітку 1941-го, коли синові було кілька тижнів.",
+   "sosa": 8,
+   "line": "patrilineal"
+  },
+  {
+   "id": "uliana",
+   "short": "Уляна Кринична",
+   "status": "partial",
+   "alive": false,
+   "places": [
+    "krynytsia"
+   ],
+   "notes": [],
+   "gaps": [],
+   "name": "Уляна Кринична",
+   "sex": "f",
+   "gen": 3,
+   "clan": "krynychni",
+   "place": "Криниця",
+   "proof": "archive",
+   "certainty": "proven",
+   "bornEst": "≈1915 (26 років у 1941)",
+   "died": "1998",
+   "burial": "Криниця, сільське кладовище",
+   "about": "Прабаба Уляна. Сама виростила сина.",
+   "edge": {
+    "k": "key",
+    "q": "Яке прізвище було в баби Уляни до заміжжя і звідки вона родом?",
+    "who": [
+     "baba-hanna",
+     "titka"
+    ],
+    "opens": "Батьків баби Уляни й увесь її рід. Зараз про них не відомо нічого.",
+    "also": "Напис на памʼятнику, свідоцтво про смерть, підпис на старому фото."
+   },
+   "spouse": [
+    "ivan"
+   ],
+   "sosa": 9,
+   "line": "paternal"
+  },
+  {
+   "id": "stepan",
+   "short": "Степан Левада",
+   "status": "partial",
+   "alive": false,
+   "places": [
+    "levady"
+   ],
+   "notes": [],
+   "gaps": [],
+   "name": "Степан Минович Левада",
+   "sex": "m",
+   "gen": 3,
+   "clan": "levady-rid",
+   "place": "Левади",
+   "proof": "archive",
+   "certainty": "proven",
+   "bornEst": "≈1908 (29 років у 1937)",
+   "died": "12.10.1937",
+   "cause": "розстріляний",
+   "causeRaw": "розстріляний",
+   "burialEst": "місце страти, точно не відоме",
+   "burialWhy": "родині не повідомили",
+   "parents": [
+    "myna"
+   ],
+   "spouse": [
+    "paraska"
+   ],
+   "stan": "selianyn",
+   "about": "Прадід Степан. Відмовився йти до колгоспу.",
+   "repr": {
+    "sure": "точно",
+    "why": "збігаються імʼя, по батькові, село, вік і дружина",
+    "arrest": "19.08.1937",
+    "job": "одноосібник",
+    "charge": "\"антирадянська агітація\"",
+    "court": "трійка, без суду й захисника",
+    "term": "розстріл",
+    "fate": "розстріляний 12.10.1937",
+    "rehab": "1989",
+    "url": "https://www.reabit.org.ua/nbr/"
+   },
+   "sosa": 10,
+   "line": "paternal"
+  },
+  {
+   "id": "paraska",
+   "short": "Параска Левада",
+   "status": "partial",
+   "alive": false,
+   "places": [
+    "levady"
+   ],
+   "notes": [],
+   "gaps": [],
+   "name": "Параска Левада",
+   "sex": "f",
+   "gen": 3,
+   "clan": "levady-rid",
+   "place": "Левади",
+   "proof": "family",
+   "certainty": "probable",
+   "bornEst": "≈1914 (23 роки у 1937)",
+   "about": "Прабаба Параска. Лишилась сама з немовлям.",
+   "spouse": [
+    "stepan"
+   ],
+   "sosa": 11,
+   "line": "paternal"
+  },
+  {
+   "id": "danylo",
+   "short": "Данило Гай",
+   "status": "known",
+   "alive": false,
+   "places": [
+    "haiok"
+   ],
+   "notes": [],
+   "gaps": [],
+   "name": "Данило Прокопович Гай",
+   "sex": "m",
+   "gen": 3,
+   "clan": "hai",
+   "place": "Гайок",
+   "proof": "archive",
+   "certainty": "proven",
+   "born": "30.12.1915",
+   "bornPlace": "Гайок",
+   "died": "1980",
+   "burial": "Гайок",
+   "parents": [
+    "prokip",
+    "oryshka"
+   ],
+   "spouse": [
+    "katria"
+   ],
+   "about": "Прадід Данило, пасічник.",
+   "sosa": 12,
+   "line": "maternal"
+  },
+  {
+   "id": "katria",
+   "short": "Катря Гай",
+   "status": "partial",
+   "alive": false,
+   "places": [
+    "haiok"
+   ],
+   "notes": [],
+   "gaps": [],
+   "name": "Катря Гай",
+   "sex": "f",
+   "gen": 3,
+   "clan": "hai",
+   "place": "Гайок",
+   "proof": "family",
+   "certainty": "possible",
+   "bornEst": "≈1920",
+   "edge": {
+    "k": "key",
+    "q": "Як звали бабу Катрю по батькові і з якого вона села?",
+    "who": [
+     "baba-mariia",
+     "mama"
+    ],
+    "opens": "Цілу нову гілку: її батьків, братів і сестер."
+   },
+   "spouse": [
+    "danylo"
+   ],
+   "sosa": 13,
+   "line": "maternal"
+  },
+  {
+   "id": "tymofii",
+   "short": "Тимофій Струк",
+   "status": "partial",
+   "alive": false,
+   "places": [
+    "haiok"
+   ],
+   "notes": [],
+   "gaps": [],
+   "name": "Тимофій Струк",
+   "sex": "m",
+   "gen": 3,
+   "clan": "struky",
+   "place": "Гайок",
+   "proof": "family",
+   "certainty": "possible",
+   "bornEst": "≈1922",
+   "spouse": [
+    "motria"
+   ],
+   "about": "Прадід Тимофій. Про нього знаємо лише зі слів баби Марії.",
+   "sosa": 14,
+   "line": "maternal"
+  },
+  {
+   "id": "motria",
+   "short": "Мотря Струк",
+   "status": "partial",
+   "alive": false,
+   "places": [
+    "haiok"
+   ],
+   "notes": [],
+   "gaps": [],
+   "name": "Мотря Струк",
+   "sex": "f",
+   "gen": 3,
+   "clan": "struky",
+   "place": "Гайок",
+   "proof": "family",
+   "certainty": "possible",
+   "bornEst": "≈1925",
+   "spouse": [
+    "tymofii"
+   ],
+   "sosa": 15,
+   "line": "matrilineal"
+  },
+  {
+   "id": "omelian",
+   "short": "Омелян Криничний",
+   "status": "known",
+   "alive": false,
+   "places": [
+    "krynytsia"
+   ],
+   "notes": [],
+   "gaps": [],
+   "name": "Омелян Савович Криничний",
+   "sex": "m",
+   "gen": 4,
+   "clan": "krynychni",
+   "place": "Криниця",
+   "proof": "archive",
+   "certainty": "proven",
+   "born": "08.08.1878",
+   "bornPlace": "Криниця",
+   "died": "02.03.1933",
+   "cause": "голод",
+   "causeRaw": "від виснаження",
+   "burial": "Криниця, сільське кладовище",
+   "parents": [
+    "sava",
+    "yivha"
+   ],
+   "spouse": [
+    "horpyna"
+   ],
+   "stan": "kozak",
+   "about": "Прапрадід Омелян, козак. Помер у Голодомор.",
+   "sosa": 16,
+   "line": "patrilineal"
+  },
+  {
+   "id": "horpyna",
+   "short": "Горпина Кринична",
+   "status": "partial",
+   "alive": false,
+   "places": [
+    "krynytsia"
+   ],
+   "notes": [],
+   "gaps": [],
+   "name": "Горпина Кринична (дів. Верес)",
+   "sex": "f",
+   "gen": 4,
+   "clan": "krynychni",
+   "place": "Криниця",
+   "proof": "archive",
+   "certainty": "proven",
+   "bornEst": "≈1884 (19 років у 1903)",
+   "maiden": "Верес",
+   "stan": "kozak",
+   "spouse": [
+    "omelian"
+   ],
+   "sosa": 17,
+   "line": "paternal"
+  },
+  {
+   "id": "khveska",
+   "short": "Хвеська Кринична",
+   "status": "known",
+   "alive": false,
+   "places": [
+    "krynytsia"
+   ],
+   "notes": [],
+   "gaps": [],
+   "name": "Хвеська Омелянівна Кринична",
+   "sex": "f",
+   "gen": 3,
+   "clan": "krynychni",
+   "place": "Криниця",
+   "proof": "archive",
+   "certainty": "proven",
+   "born": "11.01.1905",
+   "died": "29.03.1906",
+   "cause": "кір",
+   "causeRaw": "отъ кори",
+   "burialEst": "Криниця",
+   "burialWhy": "у книзі не вказано",
+   "parents": [
+    "omelian",
+    "horpyna"
+   ],
+   "line": "collateral"
+  },
+  {
+   "id": "myna",
+   "short": "Мина Левада",
+   "status": "unknown",
+   "alive": false,
+   "places": [
+    "levady"
+   ],
+   "notes": [],
+   "gaps": [],
+   "name": "Мина Левада",
+   "sex": "m",
+   "gen": 4,
+   "clan": "levady-rid",
+   "place": "Левади",
+   "proof": "inference",
+   "certainty": "probable",
+   "about": "Відомий лише з по батькові сина.",
+   "sosa": 20,
+   "line": "paternal"
+  },
+  {
+   "id": "prokip",
+   "short": "Прокіп Гай",
+   "status": "partial",
+   "alive": false,
+   "places": [
+    "haiok"
+   ],
+   "notes": [],
+   "gaps": [],
+   "name": "Прокіп Гай",
+   "sex": "m",
+   "gen": 4,
+   "clan": "hai",
+   "place": "Гайок",
+   "proof": "archive",
+   "certainty": "proven",
+   "bornEst": "≈1883 (32 роки у 1915)",
+   "spouse": [
+    "oryshka"
+   ],
+   "stan": "selianyn",
+   "parents": [
+    "yakiv"
+   ],
+   "sosa": 24,
+   "line": "maternal"
+  },
+  {
+   "id": "oryshka",
+   "short": "Оришка Гай",
+   "status": "partial",
+   "alive": false,
+   "places": [
+    "haiok"
+   ],
+   "notes": [],
+   "gaps": [],
+   "name": "Оришка Іванівна Гай",
+   "sex": "f",
+   "gen": 4,
+   "clan": "hai",
+   "place": "Гайок",
+   "proof": "archive",
+   "certainty": "proven",
+   "bornEst": "≈1889 (26 років у 1915)",
+   "stan": "selianyn",
+   "spouse": [
+    "prokip"
+   ],
+   "sosa": 25,
+   "line": "maternal"
+  },
+  {
+   "id": "sava",
+   "short": "Сава Криничний",
+   "status": "partial",
+   "alive": false,
+   "places": [
+    "krynytsia"
+   ],
+   "notes": [],
+   "gaps": [],
+   "name": "Сава Грицькович Криничний",
+   "sex": "m",
+   "gen": 5,
+   "clan": "krynychni",
+   "place": "Криниця",
+   "proof": "archive",
+   "certainty": "proven",
+   "bornEst": "≈1848 (30 років у 1878)",
+   "died": "19.11.1909",
+   "cause": "старість",
+   "causeRaw": "отъ старости",
+   "burial": "Криниця, парафіяльне кладовище",
+   "parents": [
+    "hrytsko"
+   ],
+   "spouse": [
+    "yivha"
+   ],
+   "stan": "kozak",
+   "about": "Козак. Мав млин на двох каменях.",
+   "sosa": 32,
+   "line": "patrilineal"
+  },
+  {
+   "id": "yivha",
+   "short": "Ївга Кринична",
+   "status": "partial",
+   "alive": false,
+   "places": [
+    "krynytsia"
+   ],
+   "notes": [],
+   "gaps": [],
+   "name": "Ївга Петрівна Кринична",
+   "sex": "f",
+   "gen": 5,
+   "clan": "krynychni",
+   "place": "Криниця",
+   "proof": "archive",
+   "certainty": "proven",
+   "bornEst": "≈1853 (25 років у 1878)",
+   "stan": "kozak",
+   "spouse": [
+    "sava"
+   ],
+   "sosa": 33,
+   "line": "paternal"
+  },
+  {
+   "id": "yakiv",
+   "short": "Яків Гай",
+   "status": "partial",
+   "alive": false,
+   "places": [
+    "haiok"
+   ],
+   "notes": [],
+   "gaps": [],
+   "name": "Яків Гай",
+   "sex": "m",
+   "gen": 5,
+   "clan": "hai",
+   "place": "Гайок",
+   "proof": "archive",
+   "certainty": "probable",
+   "bornEst": "≈1850",
+   "stan": "kripak",
+   "about": "Народився кріпаком, а дітей ростив уже вільним.",
+   "edge": {
+    "k": "arch",
+    "why": "Книг Гайка за 1830-1855 роки у відкритих архівах немає. Лишається запит до обласного архіву."
+   },
+   "sosa": 48,
+   "line": "maternal"
+  },
+  {
+   "id": "hrytsko",
+   "short": "Грицько Криничний",
+   "status": "partial",
+   "alive": false,
+   "places": [
+    "krynytsia"
+   ],
+   "notes": [],
+   "gaps": [],
+   "name": "Грицько Криничний",
+   "sex": "m",
+   "gen": 6,
+   "clan": "krynychni",
+   "place": "Криниця",
+   "proof": "archive",
+   "certainty": "probable",
+   "bornEst": "≈1815",
+   "stan": "kozak",
+   "about": "Найдавніший Криничний, якого ми знаємо.",
+   "edge": {
+    "k": "wall",
+    "why": "Книги Криниці до 1840 року згоріли разом із церквою, інших списків села не знайдено."
+   },
+   "sosa": 64,
+   "line": "patrilineal"
+  }
+ ],
+ "events": [],
+ "places": [
+  {
+   "id": "kyiv",
+   "sub": "",
+   "who": [
+    "ya",
+    "sestra",
+    "tato",
+    "mama"
+   ],
+   "name": "Київ",
+   "lat": 50.45,
+   "lon": 30.52,
+   "krai": "prav",
+   "about": "Тут живе Остап."
+  },
+  {
+   "id": "krynytsia",
+   "sub": "вигадане село",
+   "who": [
+    "tato",
+    "titka",
+    "did-petro",
+    "baba-hanna",
+    "ivan",
+    "uliana",
+    "omelian",
+    "horpyna",
+    "khveska",
+    "sava",
+    "yivha",
+    "hrytsko"
+   ],
+   "name": "Криниця",
+   "lat": 50.35,
+   "lon": 33.9,
+   "krai": "het",
+   "about": "Козацьке село, гніздо Криничних. Тут народився дід Петро."
+  },
+  {
+   "id": "levady",
+   "sub": "вигадане село",
+   "who": [
+    "baba-hanna",
+    "stepan",
+    "paraska",
+    "myna"
+   ],
+   "name": "Левади",
+   "lat": 50.15,
+   "lon": 34.25,
+   "krai": "het",
+   "about": "Рідне село баби Ганни."
+  },
+  {
+   "id": "haiok",
+   "sub": "вигадане село",
+   "who": [
+    "mama",
+    "did-vasyl",
+    "baba-mariia",
+    "danylo",
+    "katria",
+    "tymofii",
+    "motria",
+    "prokip",
+    "oryshka",
+    "yakiv"
+   ],
+   "name": "Гайок",
+   "lat": 51.05,
+   "lon": 28.3,
+   "krai": "pol",
+   "about": "Поліське село, звідки мамин рід."
+  }
+ ],
+ "ventures": [],
+ "clans": [
+  {
+   "id": "krynychni",
+   "sub": "",
+   "c": "#9a7b1f",
+   "places": [
+    "krynytsia"
+   ],
+   "variants": [
+    "Криничний",
+    "Криниченко"
+   ],
+   "name": "Криничні",
+   "about": "Козацький рід із Криниці. Прізвище, мабуть, від криниці біля двору.",
+   "kind": "direct",
+   "from": "krynytsia"
+  },
+  {
+   "id": "levady-rid",
+   "sub": "",
+   "c": "#4b7f3a",
+   "places": [
+    "levady"
+   ],
+   "variants": [
+    "Левада"
+   ],
+   "name": "Левади",
+   "about": "Рід баби Ганни з села Левади.",
+   "kind": "direct",
+   "from": "levady"
+  },
+  {
+   "id": "hai",
+   "sub": "",
+   "c": "#2f6f9f",
+   "places": [
+    "haiok"
+   ],
+   "variants": [
+    "Гай",
+    "Гаєнко"
+   ],
+   "name": "Гаї",
+   "about": "Кріпаки, згодом вільні селяни з Гайка. Рід діда Василя.",
+   "kind": "direct",
+   "from": "haiok"
+  },
+  {
+   "id": "struky",
+   "sub": "",
+   "c": "#a1493a",
+   "places": [
+    "haiok"
+   ],
+   "variants": [
+    "Струк"
+   ],
+   "name": "Струки",
+   "about": "Рід баби Марії.",
+   "kind": "direct",
+   "from": "haiok"
+  },
+  {
+   "id": "inlaw",
+   "sub": "",
+   "c": "#77776f",
+   "places": [],
+   "variants": [],
+   "name": "Через шлюб",
+   "about": "Чоловіки й дружини, чий рід окремо не ведемо.",
+   "kind": "marriage"
+  }
+ ],
+ "moves": [
+  {
+   "from": "levady",
+   "to": "krynytsia",
+   "who": "baba-hanna",
+   "clan": "levady-rid",
+   "label": "Баба Ганна: Левади → Криниця",
+   "when": "1966",
+   "y": 1966
+  },
+  {
+   "from": "krynytsia",
+   "to": "kyiv",
+   "who": "tato",
+   "clan": "krynychni",
+   "label": "Тато: Криниця → Київ",
+   "when": "1987",
+   "y": 1987
+  },
+  {
+   "from": "haiok",
+   "to": "kyiv",
+   "who": "mama",
+   "clan": "hai",
+   "label": "Мама: Гайок → Київ",
+   "when": "1991",
+   "y": 1991
+  }
+ ],
+ "patterns": [
+  {
+   "id": "bez-batka",
+   "name": "Двічі без батька",
+   "kind": "доля",
+   "status": "confirmed",
+   "who": [
+    "did-petro",
+    "baba-hanna"
+   ],
+   "text": "Петро й Ганна обоє виросли без батьків: одного забрала війна, другого терор. Можливо, тому вони так тримались одне одного.",
+   "implies": "Шукати в обох родинах, хто допомагав матерям."
+  }
+ ],
+ "archives": [],
+ "sources": [
+  {
+   "id": "metr-1878",
+   "years": "1878",
+   "who": [
+    "omelian"
+   ],
+   "checked": "opened",
+   "free": true,
+   "archive": "Приклад",
+   "code": "ф. 0, оп. 0, спр. 0",
+   "what": "Метрична книга Криниці, 1878",
+   "url": ""
+  },
+  {
+   "id": "metr-1903",
+   "years": "1903",
+   "who": [
+    "omelian"
+   ],
+   "checked": "opened",
+   "free": true,
+   "archive": "Приклад",
+   "code": "ф. 0, оп. 0, спр. 0",
+   "what": "Метрична книга Криниці, шлюби, 1903",
+   "url": ""
+  },
+  {
+   "id": "metr-1912",
+   "years": "1912",
+   "who": [
+    "ivan"
+   ],
+   "checked": "opened",
+   "free": true,
+   "archive": "Приклад",
+   "code": "ф. 0, оп. 0, спр. 0",
+   "what": "Метрична книга Криниці, 1912",
+   "url": ""
+  },
+  {
+   "id": "metr-1915",
+   "years": "1915",
+   "who": [
+    "danylo"
+   ],
+   "checked": "opened",
+   "free": true,
+   "archive": "Приклад",
+   "code": "ф. 0, оп. 0, спр. 0",
+   "what": "Метрична книга Гайка, 1915",
+   "url": ""
+  },
+  {
+   "id": "smerti",
+   "years": "1906-1933",
+   "who": [
+    "sava",
+    "omelian"
+   ],
+   "checked": "opened",
+   "free": true,
+   "archive": "Приклад",
+   "code": "ф. 0, оп. 0, спр. 0",
+   "what": "Книги смертей Криниці, 1906-1933",
+   "url": ""
+  },
+  {
+   "id": "vtraty",
+   "years": "1943",
+   "who": [
+    "ivan"
+   ],
+   "checked": "opened",
+   "free": true,
+   "archive": "Приклад",
+   "code": "ф. 0, оп. 0, спр. 0",
+   "what": "Список безповоротних втрат, 1943",
+   "url": ""
+  },
+  {
+   "id": "sprava",
+   "years": "1937",
+   "who": [
+    "stepan"
+   ],
+   "checked": "opened",
+   "free": true,
+   "archive": "Приклад",
+   "code": "ф. 0, оп. 0, спр. 0",
+   "what": "Слідча справа, 1937",
+   "url": ""
+  },
+  {
+   "id": "akt-1941",
+   "years": "1941",
+   "who": [
+    "did-petro"
+   ],
+   "checked": "opened",
+   "free": true,
+   "archive": "Приклад",
+   "code": "ф. 0, оп. 0, спр. 0",
+   "what": "Книга народжень, 1941",
+   "url": ""
+  }
+ ],
+ "ties": [
+  {
+   "proof": "archive",
+   "certainty": "proven",
+   "d": "08.08.1878",
+   "t": "Народився Омелян, син козака Сави Грицьковича Криничного й Ївги Петрівни",
+   "kind": "народження",
+   "who": [
+    "omelian",
+    "sava",
+    "yivha"
+   ],
+   "place": "Криниця",
+   "src": "metr-1878",
+   "ref": "№ 41",
+   "doc": "01",
+   "h": "Народився Омелян Криничний"
+  },
+  {
+   "proof": "archive",
+   "certainty": "proven",
+   "d": "26.01.1903",
+   "t": "Одружились Омелян Савович Криничний, 24, і Горпина Верес, 19. Поручитель - Лука Тимошенко-старший",
+   "kind": "шлюб",
+   "who": [
+    "omelian",
+    "horpyna"
+   ],
+   "place": "Криниця",
+   "src": "metr-1903",
+   "ref": "№ 5",
+   "h": "Весілля Омеляна й Горпини"
+  },
+  {
+   "proof": "archive",
+   "certainty": "proven",
+   "d": "11.01.1905",
+   "t": "Народилась Хвеська, донька Омеляна й Горпини",
+   "kind": "народження",
+   "who": [
+    "khveska",
+    "omelian",
+    "horpyna"
+   ],
+   "place": "Криниця",
+   "src": "smerti",
+   "ref": "№ 3"
+  },
+  {
+   "proof": "archive",
+   "certainty": "proven",
+   "d": "29.03.1906",
+   "t": "Від кору померла Хвеська, донька Омеляна. Їй був рік",
+   "kind": "смерть",
+   "who": [
+    "khveska",
+    "omelian"
+   ],
+   "place": "Криниця",
+   "src": "smerti",
+   "ref": "№ 12",
+   "h": "Померла маленька Хвеська"
+  },
+  {
+   "proof": "archive",
+   "certainty": "proven",
+   "d": "19.11.1909",
+   "t": "Помер Сава Грицькович Криничний, 61 рік",
+   "kind": "смерть",
+   "who": [
+    "sava",
+    "hrytsko"
+   ],
+   "place": "Криниця",
+   "src": "smerti",
+   "ref": "№ 44",
+   "h": "Помер Сава Криничний"
+  },
+  {
+   "proof": "archive",
+   "certainty": "proven",
+   "d": "24.06.1912",
+   "t": "Народився Іван, син Омеляна й Горпини. Хрещена - Степанида Коваль",
+   "kind": "народження",
+   "who": [
+    "ivan",
+    "omelian",
+    "horpyna"
+   ],
+   "place": "Криниця",
+   "src": "metr-1912",
+   "ref": "№ 30",
+   "doc": "02",
+   "h": "Народився Іван Криничний",
+   "roles": [
+    {
+     "id": "stepanyda",
+     "r": "godparent",
+     "to": "ivan"
+    }
+   ]
+  },
+  {
+   "proof": "archive",
+   "certainty": "proven",
+   "d": "30.12.1915",
+   "t": "Народився Данило, син Прокопа Яковича Гая й Оришки Іванівни",
+   "kind": "народження",
+   "who": [
+    "danylo",
+    "prokip",
+    "oryshka",
+    "yakiv"
+   ],
+   "place": "Гайок",
+   "src": "metr-1915",
+   "ref": "№ 80",
+   "h": "Народився Данило Гай"
+  },
+  {
+   "proof": "archive",
+   "certainty": "proven",
+   "d": "02.03.1933",
+   "t": "Помер Омелян Криничний, 54 роки, від виснаження",
+   "kind": "смерть",
+   "who": [
+    "omelian"
+   ],
+   "place": "Криниця",
+   "src": "smerti",
+   "ref": "№ 112",
+   "h": "Омелян помирає в Голодомор"
+  },
+  {
+   "proof": "archive",
+   "certainty": "proven",
+   "d": "12.07.1941",
+   "t": "Народився Петро, син Івана й Уляни. Хрещений - Лука Тимошенко",
+   "kind": "народження",
+   "who": [
+    "did-petro",
+    "ivan",
+    "uliana"
+   ],
+   "place": "Криниця",
+   "src": "akt-1941",
+   "ref": "акт 19",
+   "h": "Народився дід Петро",
+   "roles": [
+    {
+     "id": "luka",
+     "r": "godparent",
+     "to": "did-petro"
+    }
+   ]
+  },
+  {
+   "proof": "archive",
+   "certainty": "proven",
+   "d": "08.1941",
+   "t": "Іван і кум Лука Тимошенко пішли на війну в один день. У списку вони поруч: рядки 17 і 18",
+   "kind": "війна",
+   "who": [
+    "ivan"
+   ],
+   "place": "Криниця",
+   "src": "vtraty",
+   "h": "Іван і кум Лука йдуть на війну",
+   "roles": [
+    {
+     "id": "luka",
+     "r": "comrade",
+     "to": "ivan"
+    }
+   ]
+  },
+  {
+   "proof": "archive",
+   "certainty": "proven",
+   "d": "10.1943",
+   "t": "Іван Криничний загинув",
+   "kind": "смерть",
+   "who": [
+    "ivan",
+    "uliana"
+   ],
+   "src": "vtraty",
+   "ref": "рядок 17",
+   "doc": "03",
+   "h": "Загинув Іван Криничний"
+  }
+ ],
+ "hypos": [
+  {
+   "id": "katria-rid",
+   "q": "З якого роду баба Катря",
+   "who": [
+    "katria",
+    "danylo",
+    "did-vasyl"
+   ],
+   "slots": [],
+   "def": "",
+   "known": "Баба Марія памʼятає лише імʼя і що Катря \"не з нашого села\".",
+   "decide": "Запис про шлюб Данила й Катрі, близько 1943 року.",
+   "opts": [
+    {
+     "id": "susidnie",
+     "t": "Із сусіднього села",
+     "w": "mid",
+     "pro": [
+      "Так найчастіше й бувало: наречених брали поблизу."
+     ],
+     "con": [
+      "Прямого запису немає."
+     ],
+     "src": [],
+     "doc": []
+    },
+    {
+     "id": "evakuatsiia",
+     "t": "Опинилась тут через війну",
+     "w": "weak",
+     "pro": [
+      "Одружились під час війни."
+     ],
+     "con": [
+      "Лише здогад."
+     ],
+     "src": [],
+     "doc": []
+    }
+   ]
+  }
+ ],
+ "folk": [
+  {
+   "id": "luka",
+   "name": "Лука Тимошенко",
+   "sex": "m",
+   "note": "Сусід і кум Криничних, хрещений Петра. На війну пішов разом з Іваном.",
+   "place": "Криниця",
+   "fate": "Повернувся 1945-го, помер 1971-го",
+   "lead": "Його діти можуть памʼятати, де загинув Іван"
+  },
+  {
+   "id": "stepanyda",
+   "name": "Степанида Коваль",
+   "sex": "f",
+   "note": "Хрещена Івана.",
+   "place": "Криниця"
+  }
+ ],
+ "facts": [
+  {
+   "type": "repression",
+   "y": 19370819,
+   "d": "19.08.1937",
+   "h": "Арешт Степана Левади",
+   "t": "Степана забрали вночі. Через два місяці його розстріляли, а родині сказали: \"десять років без права листування\".",
+   "who": [
+    "stepan",
+    "paraska",
+    "baba-hanna"
+   ],
+   "place": "levady",
+   "certainty": "proven",
+   "proof": "archive",
+   "src": "sprava"
+  },
+  {
+   "type": "study",
+   "y": 1958,
+   "d": "1958",
+   "h": "Петро їде вчитись на механіка",
+   "t": "Сімнадцятирічний Петро вступає до училища в місті.",
+   "who": [
+    "did-petro"
+   ],
+   "place": "krynytsia",
+   "certainty": "proven",
+   "proof": "family"
+  },
+  {
+   "type": "marriage",
+   "y": 19660212,
+   "d": "12.02.1966",
+   "h": "Весілля Петра й Ганни",
+   "t": "Гуляли в Криниці, а музики приїхали з Левад.",
+   "who": [
+    "did-petro",
+    "baba-hanna"
+   ],
+   "place": "krynytsia",
+   "certainty": "proven",
+   "proof": "family"
+  },
+  {
+   "type": "meet",
+   "y": 1994,
+   "d": "1994",
+   "h": "Мама й тато знайомляться",
+   "t": "Познайомились у київському гуртожитку.",
+   "who": [
+    "tato",
+    "mama"
+   ],
+   "place": "kyiv",
+   "certainty": "proven",
+   "proof": "family"
+  },
+  {
+   "type": "marriage",
+   "y": 19960914,
+   "d": "14.09.1996",
+   "h": "Одружились Андрій і Леся",
+   "t": "Два роди, з козацького села й з Полісся, стають однією родиною.",
+   "who": [
+    "tato",
+    "mama"
+   ],
+   "place": "kyiv",
+   "certainty": "proven",
+   "proof": "family"
+  }
+ ],
+ "links": [],
+ "joints": [
+  {
+   "id": "ya",
+   "lvl": "proven",
+   "pro": [
+    "Свідоцтво про народження."
+   ],
+   "con": [],
+   "next": "",
+   "doc": []
+  },
+  {
+   "id": "tato",
+   "lvl": "proven",
+   "pro": [
+    "Свідоцтво про народження.",
+    "Памʼять родини."
+   ],
+   "con": [],
+   "next": "",
+   "doc": []
+  },
+  {
+   "id": "mama",
+   "lvl": "proven",
+   "pro": [
+    "Свідоцтво про народження.",
+    "Памʼять родини."
+   ],
+   "con": [],
+   "next": "",
+   "doc": []
+  },
+  {
+   "id": "did-petro",
+   "lvl": "proven",
+   "pro": [
+    "Акт 1941 року: син Івана й Уляни.",
+    "Памʼять родини."
+   ],
+   "con": [],
+   "next": "",
+   "doc": []
+  },
+  {
+   "id": "baba-hanna",
+   "lvl": "probable",
+   "pro": [
+    "Так розповідає сама баба Ганна.",
+    "У справі Степана названо дружину Параску."
+   ],
+   "con": [
+    "Свідоцтва про народження ще не бачили."
+   ],
+   "next": "Свідоцтво про народження баби Ганни.",
+   "doc": []
+  },
+  {
+   "id": "did-vasyl",
+   "lvl": "probable",
+   "pro": [
+    "По батькові Данилович.",
+    "Так памʼятає баба Марія."
+   ],
+   "con": [
+    "Документа з іменем матері немає."
+   ],
+   "next": "Запис про народження Василя, 1945 рік.",
+   "doc": []
+  },
+  {
+   "id": "baba-mariia",
+   "lvl": "possible",
+   "pro": [
+    "Слова баби Марії."
+   ],
+   "con": [
+    "Жодного документа ще немає."
+   ],
+   "next": "Свідоцтво про народження баби Марії.",
+   "doc": []
+  },
+  {
+   "id": "ivan",
+   "lvl": "proven",
+   "pro": [
+    "Метрика 1912 року: син Омеляна й Горпини."
+   ],
+   "con": [],
+   "next": "",
+   "doc": [
+    "02"
+   ]
+  },
+  {
+   "id": "stepan",
+   "lvl": "probable",
+   "pro": [
+    "По батькові Минович - у слідчій справі."
+   ],
+   "con": [
+    "Самого Мини в документах ще не знайдено, матері не знаємо."
+   ],
+   "next": "Метрика Степана, близько 1908 року.",
+   "doc": []
+  },
+  {
+   "id": "danylo",
+   "lvl": "proven",
+   "pro": [
+    "Метрика 1915 року: син Прокопа й Оришки."
+   ],
+   "con": [],
+   "next": "",
+   "doc": []
+  },
+  {
+   "id": "omelian",
+   "lvl": "proven",
+   "pro": [
+    "Метрика 1878 року: син Сави й Ївги."
+   ],
+   "con": [],
+   "next": "",
+   "doc": [
+    "01"
+   ]
+  },
+  {
+   "id": "sava",
+   "lvl": "probable",
+   "pro": [
+    "По батькові Грицькович - у метриці сина й у записі про смерть."
+   ],
+   "con": [
+    "Самого Грицька в книгах не видно: вони згоріли."
+   ],
+   "next": "",
+   "doc": []
+  },
+  {
+   "id": "prokip",
+   "lvl": "probable",
+   "pro": [
+    "По батькові Якович."
+   ],
+   "con": [
+    "Метрики Прокопа ще немає."
+   ],
+   "next": "Метрика Прокопа, близько 1883 року.",
+   "doc": []
+  }
+ ]
+}
